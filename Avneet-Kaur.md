@@ -9,5 +9,5 @@ Task Done On Day 2:
 * Wiki Setup
 * Defined various branches for Repository of various users 
 * For the restricting rights for the branch I read the following link to figure out [link1](https://stackoverflow.com/questions/13248246/git-branch-permissions)
-In this link i found out that restricting the rights to various branches was not possible although we can directly create one private and one public repo for it
+In this link i found out that restricting the rights to various branches was not possible although we can directly create one private and one public repo for it but we can still protect some branches with some access protected rights
 
