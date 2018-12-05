@@ -9,3 +9,4 @@
  * Changing it so it scrolls down the page to get *all* products displayed
  * Ignore TV Care packs as they are not TVs
  * Improved the speed of the script by reducing the time it waits for the page to load, relying on more fluent wait times instead of explicit wait times.
+ Why wont this work??!!
