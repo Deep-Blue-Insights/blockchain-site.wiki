@@ -1,3 +1,5 @@
+
+***
 Task Done On day 1:
 * Setup Github: Created account for various users and defined permissions for those users
 * Created a demo repository to work upon it
@@ -13,3 +15,17 @@ In this link i found out that restricting the rights to various branches was not
 * Started creating a basic node app to push on github
 * searched for clients for github integration 
 
+
+***
+Task Done on Day 3:
+* Setting up hierarchical Structure on Github
+* Researched Upon the Differnces Between Github/Gitlab/BitBucket
+1. Github Being more Common and more Easier to use with Vscode and Github Destop I found out that it is more on the paid side 
+2. Whereas Gitlab was more Cheaper in terms of rates and provided more control over the repos I found out that even the free version of Gitlab was build with private repos and had unlimited collaborators 
+3. Whereas the Bitbucket was comparatively more expensive than that of gitlab and it provided lesser provisions and access Controls
+
+Git Lab
+* Role Based Access Control over the Branches
+* Inbuild CI and CD
+* Easier to use with Jenkins
+* Not Compatible with Vs Code or gitub Desktop
