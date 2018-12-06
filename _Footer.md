@@ -11,5 +11,6 @@
 * integrated JIRA with GitHub, however, the smart commits are still not resolving the issue but the commits are shown on JIRA
 * A tutorials point resource on JIRA to get a bit more clearance of how to work using various kinds of issues like epic, story, tasks, and bugs.
 * Read a little bit on How to make your own pizza app.
+* Created a Slack workspace for the company.
 
 
