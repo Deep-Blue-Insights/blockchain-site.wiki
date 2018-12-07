@@ -29,3 +29,13 @@ Git Lab
 * Inbuild CI and CD
 * Easier to use with Jenkins
 * Not Compatible with Vs Code or gitub Desktop
+
+
+***
+Task one on Day 4
+* Gitlab Integration with Vscode and Github Desktop (Though i am facing some authentication problems working using both of them through gitlab)
+* Read and researched about finding better clients for git lab
+* At last found out that We can use git bash command line to push and pull the git code which is most feasible of all the present options
+* Studied the concept of forking and pull requests and merge approvals in gitlab
+* Setting up demo repo on Gitlab to work things around
+
