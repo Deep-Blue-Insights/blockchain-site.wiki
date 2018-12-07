@@ -13,4 +13,5 @@
 * Read a little bit on How to make your own pizza app.
 * Created a Slack workspace for the company.
 
-
+***
+## Day 3
