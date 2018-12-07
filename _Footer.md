@@ -15,3 +15,12 @@
 
 ***
 ## Day 3
+* Designed a final system for JIRA for our Projects
+* Final designed System (Proposal) includes: 
+   1. 3 Projects for each phase
+   2. For each project we will be choosing KANBAN board
+   3. Modules of each project will be component for the project
+   4. For phase 1 we have components as FE, BE, DataLake, DataScience and Dialog (for phase 1);content management + UI/UX layer (for phase 2), Price Comparision and User management (for phase 3) 
+   5. Functionalities will be the epic (a culmination of stories) like web page basic, gamification,comparision etc.
+   6. 
+   
