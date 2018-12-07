@@ -22,5 +22,12 @@
    3. Modules of each project will be component for the project
    4. For phase 1 we have components as FE, BE, DataLake, DataScience and Dialog (for phase 1);content management + UI/UX layer (for phase 2), Price Comparision and User management (for phase 3) 
    5. Functionalities will be the epic (a culmination of stories) like web page basic, gamification,comparision etc.
-   6. 
+   6. We can have repo for each of these epics and components and eventually create issues under them.
+
+* For the flowchart, I have installed Gantt JIRA which keeps the record for all the epics and issues.
+
+
+***
+## Day 4
+
    
