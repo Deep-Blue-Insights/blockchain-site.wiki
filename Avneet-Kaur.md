@@ -1,5 +1,7 @@
 
 ***
+
+***
 Task Done On day 1:
 * Setup Github: Created account for various users and defined permissions for those users
 * Created a demo repository to work upon it
@@ -39,3 +41,16 @@ Task one on Day 4
 * Studied the concept of forking and pull requests and merge approvals in gitlab
 * Setting up demo repo on Gitlab to work things around
 
+
+***
+Task Done Day 5 on 10 Dec 2018
+* A new repository in gitlab was created and all the testing for push and pull and merge was done through git bash and command line
+* Merging Rights were Given: Due to the fact that I was using a free account so although i couldn't allocate responsibilities person to person But while reading upon this topic I found out that Gitlab provides a set of inbuilt functionalities for 3 categories namely 
+
+    1. **Guest,** can see wiki pages, view and create issues.
+    2. **Reporter,** can do what the guest can plus view the code.
+    3. **Developer,** normal developer access, can develop, but cannot push or merge to procted branches by default.
+    4.** Master**, can do everything except managing the project.
+
+Then According to that I protected one branch in my repository and gave it rights like push into that repo could be done by Maintainers and Developers and the merge rights were given to the Maintainers only.
+* Any Commit on gitlab were visible from Jira This could be done by forming smart commits and issues such that for an issue whenever we commit something it will track back from that issue number 
