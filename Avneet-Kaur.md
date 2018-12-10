@@ -54,3 +54,4 @@ Task Done Day 5 on 10 Dec 2018
 
 Then According to that I protected one branch in my repository and gave it rights like push into that repo could be done by Maintainers and Developers and the merge rights were given to the Maintainers only.
 * Any Commit on gitlab were visible from Jira This could be done by forming smart commits and issues such that for an issue whenever we commit something it will track back from that issue number 
+* Tested the jira implementation with gitlab
