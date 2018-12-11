@@ -15,7 +15,7 @@ Install Jenkins and understand the plugins. Research regarding server specs that
 **Date - 6 December 2018**
 
 Working with gitLab CI/CD. Made a pipeline for build and testing a node.js project. Tested how a pipeline works and reasons and how a pipeline gives failure results and when it gives a successful CI.
-Worked with gitlab's inbuilt Issue control system, which is like Jira. This ICS works well with all the issues, we faced a bit of a problem with merge requests.
+Worked with GitLab's inbuilt Issue control system, which is like Jira. This ICS works well with all the issues, we faced a bit of a problem with merge requests.
 Studied about Jenkins and how to install and unlock Jenkins along with all the features of Jenkins like pipelines, GitHub integration, pre and post Build options. There is no point in installing Jenkins locally because, unless it has a public IP it won't interact with GitHub webhook.
 
 ***
@@ -28,11 +28,11 @@ Made a basic chatbot for pizza delivery using Dialogflow.com, it was a basic app
 
 **Date - 11 December 2018**
 
-installed jenkins on my local PC.
-Unlocked jenkins, and made an admin account.
-Installed all the necessary plugins including github plugin, system stats, theme, etc.
+installed Jenkins on my local PC.
+Unlocked Jenkins, and made an admin account.
+Installed all the necessary plugins including GitHub plugin, system stats, theme, etc.
 studied on various ways to get a locally hosted application on the internet without getting a server.
-Studied and installed all about ngrok.
-configured ngrok with jenkins to get it connected to a public IP.
-Connected jenkins with github.
-made jobs to run build tests after every commit on ahilya branch.
+Studied and installed all about NGROK.
+configured NGROK with Jenkins to get it connected to a public IP.
+Connected Jenkins with GitHub.
+made jobs to run build tests after every commit on Ahilya branch.
