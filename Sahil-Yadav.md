@@ -22,3 +22,17 @@ Studied about Jenkins and how to install and unlock Jenkins along with all the f
 
 **Date - 10 December 2018**
 
+Made a basic chatbot for pizza delivery using Dialogflow.com, it was a basic app with NLP and a flow to questions. Dialog flow is a service provided by Google and storage provided by firebase. Read about Jenkins and how to install and set up settings of Jenkins. Compared Jenkins with other deployment software like Octopus Deploy. I concluded that if Jenkins has the functionality to deploy there is no need to get another premium software for deployment.
+
+***
+
+**Date - 11 December 2018**
+
+installed jenkins on my local PC.
+Unlocked jenkins, and made an admin account.
+Installed all the necessary plugins including github plugin, system stats, theme, etc.
+studied on various ways to get a locally hosted application on the internet without getting a server.
+Studied and installed all about ngrok.
+configured ngrok with jenkins to get it connected to a public IP.
+Connected jenkins with github.
+made jobs to run build tests after every commit on ahilya branch.
