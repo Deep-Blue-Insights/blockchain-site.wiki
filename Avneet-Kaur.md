@@ -51,7 +51,17 @@ Task Done Day 5 on 10 Dec 2018
     3. **Developer,** normal developer access, can develop, but cannot push or merge to procted branches by default.
     4.** Master**, can do everything except managing the project.
 
-Then According to that I protected one branch in my repository and gave it rights like push into that repo could be done by Maintainers and Developers and the merge rights were given to the Maintainers only.
+
 * Any Commit on gitlab were visible from Jira This could be done by forming smart commits and issues such that for an issue whenever we commit something it will track back from that issue number 
 * Tested the jira implementation with gitlab
 * In the second half we all discussed our ideas about the chatbot that we had to make and we agreed upon using Dialog Flow with Node js to Implement this chatbot Since,using Dialog Flow provides a better interface for the chatbots than other platforms like Watson 
+
+***
+
+Task Done on 11 November
+* GitHub Integration with Git Bash and worked on commiting the code online
+* Changing the Merging rights and seeing if they works and implementing them in different repositories and checking the access rights and using them with the merge rights .
+Then According to levels discussed previously I protected some branch in my repository and gave it rights like push into that repo could be done by Maintainers and Developers and the merge rights were given to the Maintainers only.
+* Jira implementation through git bash
+* Checked and learnt a tutorial about chatbot from udemy that uses a chatbot made from dialog box and integrates it with nodejs
+
