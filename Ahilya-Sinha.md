@@ -12,3 +12,13 @@
 * timing: 155.7s with network speeds:
     * download: 41.23 Mbps
     * ping: 8ms
+
+# 06.12.18
+* Fix Samsung script to not miss certain TVs 
+* Write basic script to for Sony TVs
+* Read up on XPaths
+
+# 07.12.18
+* Found bug in Samsung Script where certain TVs (more than 2 sizes available) are skipped. 
+    * Fixed by getting Selenium to click on the scroll buttons to get link of each size available
+    * Had to rely on XPaths instead of class names as the entire shop-grid changes when the sizes are clicked on
