@@ -14,7 +14,7 @@
 * Created a Slack workspace for the company.
 
 ***
-## Day 3
+## Day 3 (6 December,2018)
 * Designed a final system for JIRA for our Projects
 * Final designed System (Proposal) includes: 
    1. 3 Projects for each phase
@@ -28,6 +28,23 @@
 
 
 ***
-## Day 4
+## Day 4 (7 December 2018)
+* Installing various plugins and application for Github and Gitlab
+* tried to check some smart commits on both Github and Gitlab 
+* smart commit commands working on Gitlab however not working on GitHub, trying to figure out the problem and recreating the Kanban board for phase 1.
+* Understanding various functionality of git plugin like the creation of separate branches for every issue and working on it and connecting it with JIRA.
 
-   
+## Day 5 (10 December 2018)
+* Researched on Dialogflow and Watson for NLU chatbot
+* various components of dialog flow like: 
+    1. Intent
+    2. Entities
+    3. Query
+    * and many more
+* Checking git plugin with Gitlab slow on reflecting smart commits compared to github.
+## Day 6 (11 December 2018)
+* Demo for Github and Gitlab to Ajay sir
+* change in the proposal will do a common project for all phases
+   * components for various modules 
+   * Epics for functionality
+* Dialogflow coursera course.
