@@ -43,3 +43,15 @@
 * configured NGROK with Jenkins to get it connected to a public IP.
 * Connected Jenkins with GitHub.
 * made jobs to run build tests after every commit on Ahilya branch.
+
+***
+
+**Date - 12 December 2018**
+
+* read various sites and forums on how to connect GitHub with Jenkins for displaying build status in every commit.
+* integrated GitHub with Jenkins for build status.
+* made Jenkins build available for every branch instead of just Ahilya branch.
+* worked on a new chatbot
+* SnatchBot is an online platform to make a multiple choice chatbot
+* made a pizza chatbot on SnatchBot
+* read about the difference between Django and Node.js
