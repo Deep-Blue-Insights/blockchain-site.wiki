@@ -26,3 +26,7 @@
 # 11.12.18
 * Saved all data from Samsung into CSV files such that fields aren't jumbled when certain fields aren't given for a particular product. Product details are stored in dicts and None values create empty fields in the CSV. 
 * Ran into errors of getting incomplete details from Samsung for certain products, fixed by using obj.get_attribute('textContent') instead of obj.text 
+
+# 12.12.18
+* Added Model, Price and Link fields to data collected from Samsung. 
+* Script takes ~500-800s to run. 
