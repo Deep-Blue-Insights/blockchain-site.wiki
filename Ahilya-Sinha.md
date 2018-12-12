@@ -22,3 +22,7 @@
 * Found bug in Samsung Script where certain TVs (more than 2 sizes available) are skipped. 
     * Fixed by getting Selenium to click on the scroll buttons to get link of each size available
     * Had to rely on XPaths instead of class names as the entire shop-grid changes when the sizes are clicked on
+
+# 11.12.18
+* Saved all data from Samsung into CSV files such that fields aren't jumbled when certain fields aren't given for a particular product. Product details are stored in dicts and None values create empty fields in the CSV. 
+* Ran into errors of getting incomplete details from Samsung for certain products, fixed by using obj.get_attribute('textContent') instead of obj.text 
