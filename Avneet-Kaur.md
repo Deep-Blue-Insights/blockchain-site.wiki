@@ -75,8 +75,8 @@ Task Done on  12 Dec
 ***
 Tasks Done on 13 Dec
 * Creates A basic Model of  Chatbot on snatchBot 
-* Completed the tutorials of dialog Flow
-* COmpleted the tutorial of javascript 
-* Started the tutorials of Nodejs 
+* Completed the tutorials of dialog Flow from udemy
+* COmpleted the tutorial of javascript  from youtube and w3schools
+* Started the tutorials of Nodejs from coursera
 
 
