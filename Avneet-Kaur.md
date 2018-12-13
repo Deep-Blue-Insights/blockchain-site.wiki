@@ -58,7 +58,7 @@ Task Done Day 5 on 10 Dec 2018
 
 ***
 
-Task Done on 11 November
+Task Done on 11 Dec
 * GitHub Integration with Git Bash and worked on commiting the code online
 * Changing the Merging rights and seeing if they works and implementing them in different repositories and checking the access rights and using them with the merge rights .
 Then According to levels discussed previously I protected some branch in my repository and gave it rights like push into that repo could be done by Maintainers and Developers and the merge rights were given to the Maintainers only.
@@ -66,9 +66,17 @@ Then According to levels discussed previously I protected some branch in my repo
 * Checked and learnt a tutorial about chatbot from udemy that uses a chatbot made from dialog box and integrates it with nodejs
 
 ***
-Task Done on  12 November
+Task Done on  12 Dec
 * Git hub Integration with sahil we found a way to give the jenkins system priviledges by alloting it a personal access token 
 * I tried to find ways implement the chatbot and node js and Dialog FLow by watching various tutorials from udemy 
 * Comparison between Watson and Dialog FLow[link1 a](https://developer.ibm.com/dwblog/2017/chatbot-watson-conversation-natural-language-understanding-nlu/) and Since I could find any tutorial for watson I couldn't immplemnet a chatbox using it but I made a temporary chatbox using Dialog Flow
 * Also I looked at SnatchBots which provides a way to give options just like whta we want for our chatbots without giving extra python code.
+* 
+***
+Tasks Done on 13 Dec
+* Creates A basic Model of  Chatbot on snatchBot 
+* Completed the tutorials of dialog Flow
+* COmpleted the tutorial of javascript 
+* Started the tutorials of Nodejs 
+
 
