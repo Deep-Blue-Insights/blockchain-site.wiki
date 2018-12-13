@@ -70,5 +70,5 @@ Task Done on  12 November
 * Git hub Integration with sahil we found a way to give the jenkins system priviledges by alloting it a personal access token 
 * I tried to find ways implement the chatbot and node js and Dialog FLow by watching various tutorials from udemy 
 * Comparison between Watson and Dialog FLow[link1 a](https://developer.ibm.com/dwblog/2017/chatbot-watson-conversation-natural-language-understanding-nlu/) and Since I could find any tutorial for watson I couldn't immplemnet a chatbox using it but I made a temporary chatbox using Dialog Flow
-* Also As sahil suggested I looked at SnapBots which provides a way to give options just like whta we want for our chatbots without giving extra python code.
+* Also I looked at SnatchBots which provides a way to give options just like whta we want for our chatbots without giving extra python code.
 
