@@ -66,3 +66,5 @@
 * made a pizza chatbot on SnatchBot.
 * learned about node package manager
 * learned about node version manager
+* Stopped the Jenkins Server and the NGROK service because it was taking a toll on my systems and made it run slow.
+* Uninstalled Jenkins server completely to avoid memory loss.
