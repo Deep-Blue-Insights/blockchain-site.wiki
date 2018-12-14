@@ -53,5 +53,15 @@
 * made Jenkins build available for every branch instead of just Ahilya branch.
 * worked on a new chatbot
 * SnatchBot is an online platform to make a multiple choice chatbot
-* made a pizza chatbot on SnatchBot
 * read about the difference between Django and Node.js
+
+***
+
+**Date - 12 December 2018**
+
+* started with the angular tutorial.
+* learned about components in angular.
+* made a basic angular app.
+* made a pizza chatbot on SnatchBot.
+* learned about node package manager
+* learned about node version manager
