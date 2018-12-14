@@ -80,3 +80,11 @@ Tasks Done on 13 Dec
 * Started the tutorials of Nodejs from coursera
 
 
+***
+
+
+Task Done on 14 Dec
+* Tested the chatbot link provided .
+* Node Js Tutorial and Setup for node and angular on github and gitlab
+* Tried to write a basic code on angular
+
