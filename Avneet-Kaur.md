@@ -85,6 +85,7 @@ Tasks Done on 13 Dec
 
 Task Done on 14 Dec
 * Tested the chatbot link provided .
+Below is the link for the screenshots[link for screenshots](https://drive.google.com/open?id=1-pSnAaugzSs_OhfMTJN2nAWVL7lfjOdS)
 * Node Js Tutorial and Setup for node and angular on github and gitlab
 * Tried to write a basic code on angular
 
