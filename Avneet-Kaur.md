@@ -89,3 +89,11 @@ Below is the link for the screenshots[link for screenshots](https://drive.google
 * Node Js Tutorial and Setup for node and angular on github and gitlab
 * Tried to write a basic code on angular
 
+
+***
+
+Task Done on 17 Dec
+* Angular and node setup on  my machine
+* Saw various examples of the arch diagram and Worked on the our Technical architecture diagram 
+* Watched 2-3 tutorials for various architectures we could use and how what are the differences among them For Eg: Mean architecture and Rest Api
+* WOrked a bit on the chatbot using the dialog Flow.
