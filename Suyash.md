@@ -42,9 +42,36 @@
     3. Query
     * and many more
 * Checking git plugin with Gitlab slow on reflecting smart commits compared to github.
+
+***
+
 ## Day 6 (11 December 2018)
 * Demo for Github and Gitlab to Ajay sir
 * change in the proposal will do a common project for all phases
    * components for various modules 
    * Epics for functionality
 * Dialogflow coursera course.
+
+***
+
+## Day 7 (12 December 2018)
+* completed week 1 of course on Dialogflow
+* Tried some sample chatbots and worked on intent
+* started with the Angular course on coursera (John Hopkins course)
+***
+
+## Day 8 (13 December 2018)
+* Completed week 1 of Angular course but realized that javascript is a necessary pre-req
+* Started with the course of javascript, spent about 3 hours on that.
+* checked out some links on make your own Pizza app on Angular (a medium article might be uselful link: https://medium.com/coding-blocks/learning-dynamic-components-making-a-pizza-creator-app-using-angular-56b15f01820)
+* Searched some material on Tech Architecture got a few links on MEAN architecture : https://evincedev.com/blog/mean-stack-architecture/ (still a little dicy as to what deliverables are necessary for tech arcitecture)
+***
+
+## Day 9 (14 December 2018)
+* Finished JS course on coursera, landed up on Angularjs course by same prof.
+* worked on a few make your own pizza app but it wasn't working so trying to figure out some problems.
+* Set up the environment for Angular in linux and Windows.
+* read something about MEAN Architecture and a few more possible tech models/Architecture. 
+***
+
+## Day 10 (17 December 2018)
