@@ -97,3 +97,12 @@ Task Done on 17 Dec
 * Saw various examples of the arch diagram and Worked on the our Technical architecture diagram 
 * Watched 2-3 tutorials for various architectures we could use and how what are the differences among them For Eg: Mean architecture and Rest Api
 * WOrked a bit on the chatbot using the dialog Flow and built a chatbot for  trip planning which includes room booking car booking and flight booking
+
+***
+
+task Done on 18 December 2018
+1. Fixed some of the bugs in my dialog flow chatbot
+2. research upon the ways in which we can implement and worked out a way to implememt payloads in dialog flow that will help us create buttons in our chatbot  Some of the links are mentioned below
+https://www.youtube.com/watch?v=4xDZtdYVxYE and dialog flow documentation
+and setup dialog flow with google assistant
+
