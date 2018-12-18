@@ -105,4 +105,5 @@ task Done on 18 December 2018
 2. research upon the ways in which we can implement and worked out a way to implememt payloads in dialog flow that will help us create buttons in our chatbot  Some of the links are mentioned below
 https://www.youtube.com/watch?v=4xDZtdYVxYE and dialog flow documentation
 and setup dialog flow with google assistant
+3. Added some functionalities in our tech architecture 
 
