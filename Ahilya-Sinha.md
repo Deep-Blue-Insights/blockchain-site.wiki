@@ -30,3 +30,18 @@
 # 12.12.18
 * Added Model, Price and Link fields to data collected from Samsung. 
 * Script takes ~500-800s to run. 
+
+# 13.12.18
+* Added config.json which contains column mappings from samsung data to the master data sheet
+* Worked on samsung script so it visits pages of all products
+
+# 14.12.18 - 17.12.18 
+* Travelling
+
+# 18.12.18
+* Looked at Sony item specification page source code and came up with a strategy to scrape data from it 
+* Created a private repository for the scraping scripts and added team members to it
+
+# 19.12.18
+* Collected data from Sony using earlier defined strategy 
+* Set data to be added to a csv once scraping is complete
