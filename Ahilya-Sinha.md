@@ -45,3 +45,4 @@
 # 19.12.18
 * Collected data from Sony using earlier defined strategy 
 * Set data to be added to a csv once scraping is complete
+* Found an error relating to products only available in single sizes (such as https://www.sony.co.in/electronics/televisions/w672f-series/specifications ). Errors arise as the page layout is completely different than for products available in multiple dimensions. 
