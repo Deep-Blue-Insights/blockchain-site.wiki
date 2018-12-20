@@ -107,3 +107,21 @@ https://www.youtube.com/watch?v=4xDZtdYVxYE and dialog flow documentation
 and setup dialog flow with google assistant
 3. Added some functionalities in our tech architecture 
 
+
+***
+
+
+Tasks done on 19 December
+* Studied some articles differntiating various chatbot tools alike DialogFlow,Chatfuel ,Mobile monkey and many chat
+SOme of the links provided below are giving genuine explaination on why and how to use any of these 
+1. https://www.thinktuitive.com/comparison-manychat-vs-chatfuel/
+2. https://www.youtube.com/watch?v=_q_7JdBa2vo
+3. https://www.youtube.com/watch?v=RsV914rGYow
+And the link that was provided by Ajay Sir which only gave a jist about the four of them
+https://chatbotslife.com/comparing-mobilemonkey-chatfuel-manychat-and-dialogflow-b0f7ca169d65
+* Worked on an angular tutorial: it took me a lot of time because understanding angular and working on it is quite trickier cause it has a very large directory structure and functionalities.
+* Improved my dialog Flow chatbot by adding a book train functionality and fixed some of its bugs
+
+***
+Tasks Done on 20 December
+* 
