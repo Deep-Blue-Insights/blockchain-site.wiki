@@ -124,4 +124,6 @@ https://chatbotslife.com/comparing-mobilemonkey-chatfuel-manychat-and-dialogflow
 
 ***
 Tasks Done on 20 December
-* 
+* Read the Article on the link https://chatbotslife.com/guide-to-making-a-brilliant-chatbot-8a554882205e
+and then leading from this read and researched about various other platforms like botsociety landbot.io,hubsport and TARS.
+* finding ways to add option and quick replies to our chatbot through dialog flow
