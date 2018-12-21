@@ -133,5 +133,5 @@ and then leading from this read and researched about various other platforms lik
 Tasks Done on 21 December
 *  Dialog FLow Chatbot Added Functinalities
 * Created a model for our TV based chatbot on paper and defined various intents and other entities
-* Angular Tutorial 
+* Angular Tutorial and setup angular application adn figured out various packages that we outta use and read about some of the libraries and modules like mat-grid flex layout and other mat functionalities
 * Added functionalities in our arch design
