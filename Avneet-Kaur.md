@@ -137,6 +137,7 @@ Tasks Done on 21 December
 * Added functionalities in our arch design
 * zendesk tutorials on how to integrate zendesk with watson
 **** 
+Tasks doen on 24 December
 * Completed Angular Tutorial from coursera
 * Read and researched upon the zendesk live chat platform and figure dout the way to integrate with dialog flow
 * Tried to smart talk buttons in the chatbot
