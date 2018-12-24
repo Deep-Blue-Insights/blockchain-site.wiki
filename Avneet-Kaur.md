@@ -131,7 +131,13 @@ and then leading from this read and researched about various other platforms lik
 
 ***
 Tasks Done on 21 December
-*  Dialog FLow Chatbot Added Functinalities
+*  Dialog FLow Chatbot Added Functionalities
 * Created a model for our TV based chatbot on paper and defined various intents and other entities
-* Angular Tutorial and setup angular application adn figured out various packages that we outta use and read about some of the libraries and modules like mat-grid flex layout and other mat functionalities
+* Angular Tutorial and setup angular application and figured out various packages that we outta use and read about some of the libraries and modules like mat-grid flex layout and other mat functionalities
 * Added functionalities in our arch design
+* zendesk tutorials on how to integrate zendesk with watson
+**** 
+* Completed Angular Tutorial from coursera
+* Read and researched upon the zendesk live chat platform and figure dout the way to integrate with dialog flow
+* Tried to smart talk buttons in the chatbot
+* 
