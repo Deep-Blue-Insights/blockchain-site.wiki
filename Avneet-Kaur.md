@@ -141,4 +141,4 @@ Tasks doen on 24 December
 * Completed Angular Tutorial from coursera
 * Read and researched upon the zendesk live chat platform and figure dout the way to integrate with dialog flow
 * Tried to smart talk buttons in the chatbot
-* 
+* Zendesk tutorials for integration with watson
