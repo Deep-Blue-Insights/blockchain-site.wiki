@@ -147,7 +147,7 @@ Tasks doen on 24 December
 
 ***
 Task Done on 26 December
-* Angular integration with dialog flow
+* Angular integration with dialog flow and tried to implement fulfillment and custom payload but the problem here is we need to change the custom payload to implemnt the buttons on the UI but it requires very high level angular support and with so less experience in angular we both are finding it difficult to implemnet it 
 * HTMl Integration with dialog Flow
 * Made a Chatfuel and dialogflow combined chatbot that contained buttons but the only disadvantage here is that we need to integrate facebook messenger in our web application.
 * Tech architecture Changes
