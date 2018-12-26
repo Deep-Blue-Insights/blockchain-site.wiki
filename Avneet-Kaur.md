@@ -1,6 +1,8 @@
 
 ***
 
+***
+
 Task Done On day 1:
 * Setup Github: Created account for various users and defined permissions for those users
 * Created a demo repository to work upon it
@@ -142,3 +144,11 @@ Tasks doen on 24 December
 * Read and researched upon the zendesk live chat platform and figure dout the way to integrate with dialog flow
 * Tried to smart talk buttons in the chatbot
 * Zendesk tutorials for integration with watson
+
+***
+Task Done on 26 December
+* Angular integration with dialog flow
+* HTMl Integration with dialog Flow
+* Made a Chatfuel and dialogflow combined chatbot that contained buttons but the only disadvantage here is that we need to integrate facebook messenger in our web application.
+* Tech architecture Changes
+* Worked on the database problem provided
