@@ -75,3 +75,30 @@
 ***
 
 ## Day 10 (17 December 2018)
+* Difference between Angular and Angularjs, course was on Angularjs and we have to work on Angular, so landed up on a new course by hong kong university.
+* read some tutorials on Angularjs.
+* worked on Dialogflow to make a new chatbot which acted like a TV salesperson 
+   * Defined the intents and worked on its various attributes
+
+***
+## Day 11 (18 December 2018)
+* Worked on tech Architecture with Avneet by using creatly app
+* Searched on some pre-existing Tech Architecture and prepared a prototype of our tech architecture.
+* Tested Dialogflow chatbot on various cases, added small talk feature and response was good.
+* Tried some basic examples of Angular based assignments.
+
+***
+## Day 12 (19 December 2018)
+* Continued working on tech Architecture, various flaws and incompletion detected.
+* Tested some sample chatbots and tried to search some other chat bots 
+
+***
+## Day 13 (20 December 2018)
+
+
+***
+## Day 14 (24 December 2018)
+
+
+***
+## Day 15 (26 December 2018)
