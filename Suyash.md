@@ -92,11 +92,12 @@
 * Continued working on tech Architecture, various flaws and incompletion detected.
 * Tested some sample chatbots and tried some other chatbot platform like chatfuel and motion.ai
 * Checked some angular tutorials on how to integrate chatbot with web page.
-* Angular course still under progress
+* Angular course still under progress.
 
 ***
 ## Day 13 (20 December 2018)
-
+* Tried integrating some sample chatbot with our own web page using angular and it was working fine.
+* Pre-existing web interface for Dialogflow 
 
 ***
 ## Day 14 (24 December 2018)
