@@ -77,7 +77,7 @@
 ## Day 10 (17 December 2018)
 * Difference between Angular and Angularjs, course was on Angularjs and we have to work on Angular, so landed up on a new course by hong kong university.
 * read some tutorials on Angularjs.
-* worked on Dialogflow to make a new chatbot which acted like a TV salesperson 
+* worked on Dialogflow to make a new chatbot which acted like a Pizza delivery chatbot
    * Defined the intents and worked on its various attributes
 
 ***
@@ -97,11 +97,21 @@
 ***
 ## Day 13 (20 December 2018)
 * Tried integrating some sample chatbot with our own web page using angular and it was working fine.
-* Pre-existing web interface for Dialogflow 
+* Worked on Pre-existing web interface for Dialogflow and integrated the Dialogflow with web app and works good. 
+* Created a basic sample chatbot for TV purchase which takes Screen size, Display type, Budget and Company information from user and gives a final response of all the factors concatenated.
+* Task to create quick reply.
+* Discussed the Tech Architecture with Ajay sir (basic prototype) and figured out some incompletion like:
+    1. No social Media integration
+    2. Collaboration with family/friend module missing
+    3. No interface for content to be displayed on the UI part
+    4. Financial Engine missing and had to update the Data Science part, was too vague.
 
 ***
 ## Day 14 (24 December 2018)
-
-
+* Checked some links and resources on how to add quick reply to the Dialogflow chatbot.
+* Many chatbots platform which can have a quick reply feature like chatfuel. 
+* Due to slow net could not access my Coursera account but still tried to cover some concepts of Angular.
 ***
 ## Day 15 (26 December 2018)
+* worked on the chatbot and how to add quick reply to them, also added a feature of small talk wherein the chatbot won't crash on some default messages like how are you, who are you etc.
+* Worked on the tech architectureon creatly after lunch
