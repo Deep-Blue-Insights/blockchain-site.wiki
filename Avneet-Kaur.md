@@ -152,3 +152,9 @@ Task Done on 26 December
 * Made a Chatfuel and dialogflow combined chatbot that contained buttons but the only disadvantage here is that we need to integrate facebook messenger in our web application.
 * Tech architecture Changes
 * Worked on the database problem provided
+
+***
+Task Done on 27 December
+* Worked on the problem for chatbot and angular . Looked upon Integrator to Integrate the Chatfuel chat with the Dialogflow One 
+* Added Specs In our Tech architecture Basically changed the Frontend section , elaborate dthe Ui/Ux Section
+* Worked on the Database set provided for Micromax 
