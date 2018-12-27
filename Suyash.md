@@ -114,4 +114,11 @@
 ***
 ## Day 15 (26 December 2018)
 * worked on the chatbot and how to add quick reply to them, also added a feature of small talk wherein the chatbot won't crash on some default messages like how are you, who are you etc.
-* Worked on the tech architectureon creatly after lunch
+* Updated wiki for past few days. 
+* Worked on the tech architecture on creatly after lunch
+* Worked on the data entry part on the excel sheet, covered 3 sony TVs.
+
+***
+
+## Day 16 (27 December 2018)
+* 
