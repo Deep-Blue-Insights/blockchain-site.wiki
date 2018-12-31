@@ -158,3 +158,10 @@ Task Done on 27 December
 * Worked on the problem for chatbot and angular . Looked upon Integrator to Integrate the Chatfuel chat with the Dialogflow One 
 * Added Specs In our Tech architecture Basically changed the Frontend section , elaborate dthe Ui/Ux Section
 * Worked on the Database set provided for Micromax 
+
+
+***
+Tasks Done on 28 December
+* Chatfuel chatbot Integration and upgradation
+* Angular tutorial
+* Database
