@@ -121,4 +121,27 @@
 ***
 
 ## Day 16 (27 December 2018)
+* Worked on the sheet completed a few entries
+* Installed Javascript and angular tutorial on phone, an app named Solo learn
+* completed 2 modules of JS on the app
+* Dialogflow and chatfuel integrator server is still down so looking for alternative.
+
+***
+
+## Day 17 (28 December 2018)
+* completed 1 module of JS tutorial
+* searched on some other integrator for chatfuel and Dialog flow
+* checked out some tutorials of Dialog flow where the quick replies are added to chatbot however it is only available for Fb messenger UI and the tutorial is weird
+* helped in setting up some environment on server and installed some important tools that might be useful.
+* filled the sheet (3 more entries).
+
+***
+
+## Day 18 (31 December 2018)
+* Some faults detected while filling up the sheet so had to recheck them.
+* checking 8 columns of sony again
+* Had to leave early to return my Laptop in hike.
+
+***
+Day 19 (2 January 2019)
 * 
