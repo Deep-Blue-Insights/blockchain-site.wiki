@@ -165,3 +165,15 @@ Tasks Done on 28 December
 * Chatfuel chatbot Integration and upgradation
 * Angular tutorial
 * Database
+
+
+***
+
+31 December
+* Chatbot and angular documentation
+* Database Compelted Micromax TVs
+
+***
+
+2 Jan / 3rd Jan / 4th Jan  
+* Database Working on Samsung Dataset
